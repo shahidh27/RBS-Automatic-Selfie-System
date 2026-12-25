@@ -1,0 +1,4 @@
+opencv-python
+SpeechRecognition
+pyttsx3
+PyAudio
